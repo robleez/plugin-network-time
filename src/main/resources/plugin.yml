@@ -1,0 +1,8 @@
+name: GlobalTime
+main: me.jofi.globaltime.GlobalTime
+version: 1.0
+api-version: 1.21
+
+commands:
+  globaltime:
+    description: Muestra el tiempo jugado
